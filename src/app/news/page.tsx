@@ -15,7 +15,7 @@ const newsItems = [
     title: "Updates from Baruten Innovation Centre",
     description:
       "Stay informed about activities, announcements and developments at Baruten Innovation Centre.",
-    image: "/images/news/training-event.jpg",
+    image: "/images/news/bic-community-workshop.webp",
     alt: "Activities at Baruten Innovation Centre",
     date: "Coming Soon",
   },
@@ -24,7 +24,7 @@ const newsItems = [
     title: "Learning and Skills Development",
     description:
       "Discover updates about practical learning and vocational skills development at BIC.",
-    image: "/images/news/community.jpg",
+    image: "/images/news/bic-training-event.webp",
     alt: "Learning and skills development",
     date: "Coming Soon",
   },
@@ -33,7 +33,7 @@ const newsItems = [
     title: "Exploring Creativity and New Ideas",
     description:
       "Follow stories about creativity, innovation and the exploration of practical ideas.",
-    image: "/images/news/featured-news.jpg",
+    image: "public/images/news/bic-community-activities.webp",
     alt: "Innovation and creative activities",
     date: "Coming Soon",
   },
@@ -84,8 +84,8 @@ export default function NewsPage() {
 
             <div className="relative aspect-[4/3] overflow-hidden rounded-xl">
               <Image
-                src="/images/news/featured-news.jpg"
-                alt="News and activities at Baruten Innovation Centre"
+                src="/images/news/bic-news-hero.webp"
+                alt="Students collaborating during a practical skills development session at Baruten Innovation Centre"
                 fill
                 priority
                 sizes="(max-width: 1023px) 100vw, 50vw"
@@ -184,7 +184,7 @@ export default function NewsPage() {
           <div className="relative">
             <div className="relative aspect-[4/3] overflow-hidden rounded-xl">
               <Image
-                src="/images/news/training-event.jpg"
+                src="/images/news/bic-news-training.webp"
                 alt="Events and activities at BIC"
                 fill
                 sizes="(max-width: 1023px) 100vw, 50vw"
