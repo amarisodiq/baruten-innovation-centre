@@ -125,8 +125,7 @@ export default function Footer() {
         {/* Bottom footer */}
         <div className="flex flex-col justify-between gap-5 pt-7 sm:flex-row sm:items-center">
           <p className="text-xs leading-6 text-white/50">
-            © {new Date().getFullYear()} Baruten Innovation Centre. All rights
-            reserved.
+            © 2026 Baruten Innovation Centre. All rights reserved.
           </p>
 
           <Link

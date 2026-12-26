@@ -9,7 +9,7 @@ const facilities = [
     title: "ICT Learning Space",
     description:
       "A space for technology learning, digital exploration and the development of practical computer skills.",
-    image: "/images/facilities/ict-lab.jpg",
+    image: "/images/facilities/bic-ict-lab.webp",
     alt: "Information technology learning space",
     icon: Monitor,
   },
@@ -18,7 +18,7 @@ const facilities = [
     title: "Fashion and Tailoring Workshop",
     description:
       "A practical learning environment for exploring sewing, garment creation and fashion design.",
-    image: "/images/facilities/fashion-workshop.jpg",
+    image: "/images/facilities/bic-fashion-workshop.webp",
     alt: "Fashion design and tailoring workshop",
     icon: Scissors,
   },
@@ -27,7 +27,7 @@ const facilities = [
     title: "Welding and Fabrication Workshop",
     description:
       "A workshop environment for practical learning in welding, metalwork and fabrication.",
-    image: "/images/facilities/welding-workshop.jpg",
+    image: "/images/facilities/bic-welding-workshop.webp",
     alt: "Welding and fabrication workshop",
     icon: Wrench,
   },

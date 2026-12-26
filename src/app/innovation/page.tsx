@@ -82,7 +82,7 @@ export default function InnovationPage() {
 
             <div className="relative aspect-[4/3] overflow-hidden rounded-xl">
               <Image
-                src="/images/innovation/featured-project.jpg"
+                src="/images/innovation/bic-student-projects.webp"
                 alt="Practical innovation and creative learning"
                 fill
                 priority
@@ -177,7 +177,7 @@ export default function InnovationPage() {
           <div className="relative">
             <div className="relative aspect-[4/3] overflow-hidden rounded-xl">
               <Image
-                src="/images/innovation/technology.jpg"
+                src="/images/innovation/bic-technology-project.webp"
                 alt="Technology and practical innovation"
                 fill
                 sizes="(max-width: 1023px) 100vw, 50vw"
@@ -220,7 +220,7 @@ export default function InnovationPage() {
           <div className="lg:order-2">
             <div className="relative aspect-[4/3] overflow-hidden rounded-xl">
               <Image
-                src="/images/innovation/creative-work.jpg"
+                src="/images/innovation/bic-creative-work.webp"
                 alt="Creative practical learning and project development"
                 fill
                 sizes="(max-width: 1023px) 100vw, 50vw"

@@ -12,7 +12,7 @@ const programmes = [
     slug: "information-technology",
     description:
       "Explore the world of technology and develop practical digital skills through learning and hands-on activities.",
-    image: "/images/programmes/ict.jpg",
+    image: "/images/programmes/bic-information-technology.webp",
     imageAlt: "Information technology learning",
     highlights: [
       "Digital skills development",
@@ -27,7 +27,7 @@ const programmes = [
     slug: "tailoring-fashion-design",
     description:
       "Develop practical skills in clothing design, garment creation and the creative process behind fashion.",
-    image: "/images/programmes/fashion.jpg",
+    image: "/images/programmes/bic-fashion-design.webp",
     imageAlt: "Tailoring and fashion design training",
     highlights: [
       "Garment construction",
@@ -42,7 +42,7 @@ const programmes = [
     slug: "welding-fabrication",
     description:
       "Explore practical metalworking skills through welding, fabrication techniques and hands-on learning.",
-    image: "/images/programmes/welding.jpg",
+    image: "/images/programmes/bic-welding-fabrication.webp",
     imageAlt: "Welding and fabrication training",
     highlights: [
       "Welding techniques",
@@ -57,7 +57,7 @@ const programmes = [
     slug: "hairstyles",
     description:
       "Develop creative hairstyling abilities through practical learning and the exploration of different styling techniques.",
-    image: "/images/programmes/hairstyles.jpg",
+    image: "/images/programmes/bic-hairstyling.webp",
     imageAlt: "Hairstyling practical training",
     highlights: [
       "Creative hairstyling",
@@ -70,7 +70,6 @@ const programmes = [
 export default function ProgrammesPage() {
   return (
     <main className="bg-white">
-      {/* HERO */}
       {/* HERO */}
       <section className="relative isolate overflow-hidden bg-white">
         {/* Interactive particle background */}

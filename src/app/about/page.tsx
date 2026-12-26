@@ -50,27 +50,27 @@ export default function AboutPage() {
   return (
     <main className="bg-white">
       {/* PAGE HERO */}
-      <section className="relative isolate overflow-hidden bg-[#003D29]">
+      <section className="relative isolate overflow-hidden bg-white">
         <div className="pointer-events-none absolute inset-0 z-0 opacity-70">
-          <ReactiveParticles variant="dark" />
+          <ReactiveParticles variant="light" />
         </div>
         <div className="relative z-10 mx-auto grid max-w-7xl items-center gap-10 px-5 py-20 sm:px-8 lg:grid-cols-2 lg:px-10 lg:py-28">
           <div>
             <div className="mb-6 flex items-center gap-3">
               <span className="h-[2px] w-9 bg-[#E9A323]" />
-              <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#E9A323]">
+              <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#005638]">
                 About Baruten Innovation Centre
               </p>
             </div>
 
-            <h1 className="max-w-xl text-4xl font-bold leading-[1.12] tracking-tight text-white sm:text-5xl lg:text-6xl">
+            <h1 className="max-w-xl text-4xl font-bold leading-[1.12] tracking-tight text-[#005638] sm:text-5xl lg:text-6xl">
               Empowering people through
-              <span className="block text-[#E9A323]">
+              <span className="block text-[#B47A12]">
                 skills and innovation.
               </span>
             </h1>
 
-            <p className="mt-7 max-w-lg text-base leading-8 text-white/75">
+            <p className="mt-7 max-w-lg text-base leading-8 text-[#59645D]">
               Discover who we are, the people behind our work and what makes
               Baruten Innovation Centre a place for learning, creativity and
               skills development.
@@ -78,7 +78,7 @@ export default function AboutPage() {
 
             <Link
               href="/programmes"
-              className="group mt-9 inline-flex items-center gap-3 rounded-md bg-[#E9A323] px-7 py-4 text-sm font-bold text-[#202923] transition hover:bg-[#F5BD48]"
+              className="group mt-9 inline-flex items-center gap-3 rounded-md bg-[#005638] px-7 py-4 text-sm font-bold text-white transition hover:bg-[#003D29]"
             >
               Explore Our Programmes
               <ArrowUpRight
@@ -93,8 +93,8 @@ export default function AboutPage() {
 
             <div className="relative aspect-[4/3] overflow-hidden rounded-xl">
               <Image
-                src="/images/about/bic-training.jpg"
-                alt="Practical learning and skills development"
+                src="/images/about/bic-about-hero.webp"
+                alt="Instructor guiding students during a collaborative practical technology training session"
                 fill
                 priority
                 sizes="(max-width: 1023px) 100vw, 50vw"
@@ -123,8 +123,8 @@ export default function AboutPage() {
 
             <div className="relative z-10 aspect-[4/4.2] overflow-hidden rounded-xl border border-[#005638]/10">
               <Image
-                src="/images/about/bic-training.jpg"
-                alt="Learners participating in practical training"
+                src="/images/about/bic-who-we-are.webp"
+                alt="Collaborating on a practical solar energy project during a workshop"
                 fill
                 sizes="(max-width: 1023px) 100vw, 50vw"
                 className="object-cover"
