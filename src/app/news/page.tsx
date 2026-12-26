@@ -33,7 +33,7 @@ const newsItems = [
     title: "Exploring Creativity and New Ideas",
     description:
       "Follow stories about creativity, innovation and the exploration of practical ideas.",
-    image: "public/images/news/bic-community-activities.webp",
+    image: "/images/news/bic-community-activities.webp",
     alt: "Innovation and creative activities",
     date: "Coming Soon",
   },
