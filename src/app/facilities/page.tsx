@@ -86,8 +86,8 @@ export default function FacilitiesPage() {
 
             <div className="relative aspect-[4/3] overflow-hidden rounded-xl">
               <Image
-                src="/images/facilities/ict-lab.jpg"
-                alt="Learning and training environment at BIC"
+                src="/images/facilities/bic-training-overview.webp"
+                alt="Collage showing students participating in ICT training, welding and fabrication, fashion design, hairdressing and practical electronics projects at Baruten Innovation Centre"
                 fill
                 priority
                 sizes="(max-width: 1023px) 100vw, 50vw"
@@ -195,8 +195,8 @@ export default function FacilitiesPage() {
           <div className="relative">
             <div className="relative aspect-[4/3] overflow-hidden rounded-xl">
               <Image
-                src="/images/facilities/welding-workshop.jpg"
-                alt="Practical skills development environment"
+                src="/images/facilities/bic-hairdressing-workshop.webp"
+                alt="Student practising hair braiding on a client during practical hairdressing training"
                 fill
                 sizes="(max-width: 1023px) 100vw, 50vw"
                 className="object-cover"
