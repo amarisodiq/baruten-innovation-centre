@@ -1,3 +1,4 @@
+
 "use client";
 
 import { useState, type FormEvent } from "react";
@@ -5,11 +6,58 @@ import Link from "next/link";
 import { ArrowLeft, ArrowRight, CheckCircle2 } from "lucide-react";
 import { supabase } from "@/lib/supabase";
 
-const programmes = [
-  "Information Technology",
-  "Tailoring and Fashion Design",
-  "Welding and Fabrication",
-  "Hairstyles",
+const programmeCategories = [
+  {
+    category: "Information & Communication Technology (ICT)",
+    programmes: [
+      "Web Design and Development",
+      "Graphic Design",
+      "UI/UX Design",
+      "Digital Marketing",
+      "Computer Appreciation and Office Productivity",
+      "Networking and Computer Maintenance",
+      "Cybersecurity Fundamentals",
+      "Phone Repair and Maintenance",
+      "Technical Skills",
+    ],
+  },
+  {
+    category: "Fashion, Beauty & Lifestyle",
+    programmes: [
+      "Fashion Design and Tailoring",
+      "Hairdressing and Styling",
+      "Beauty and Cosmetology",
+      "Monogramming",
+    ],
+  },
+  {
+    category: "Engineering & Technical Trades",
+    programmes: [
+      "Welding and Fabrication",
+      "Automobile Repair",
+      "Building and Construction",
+    ],
+  },
+  {
+    category: "Agriculture & Agribusiness",
+    programmes: [
+      "Crop Production",
+      "Livestock Production",
+      "Agriculture Value Chain Training",
+    ],
+  },
+  {
+    category: "Creative Media & Photography",
+    programmes: ["Photography", "Cinematography"],
+  },
+  {
+    category: "Furniture & Wood Technology",
+    programmes: ["Furniture Design", "Wood Technology"],
+  },
+  {
+    category: "Entrepreneurship & Business Development",
+    programmes: ["Entrepreneurship", "Business Development"],
+  },
 ];
 
 export default function RegisterPage() {
@@ -49,7 +97,7 @@ export default function RegisterPage() {
     } catch (err) {
       console.error("Application submission error:", err);
       setError(
-        "We couldn't submit your application. Please check your connection and try again.",
+        "We couldn't submit your application. Please check your connection and try again."
       );
     } finally {
       setLoading(false);
@@ -98,18 +146,27 @@ export default function RegisterPage() {
             </h2>
 
             <p className="mt-5 leading-8 text-[#59645D]">
-              Tell us a little about yourself and select the programme you are
-              interested in.
+              Tell us a little about yourself and select the training programme
+              you are interested in.
             </p>
 
             <div className="mt-10 border-l-2 border-[#E9A323] pl-5">
               <p className="font-semibold text-[#003D29]">
-                Available Programmes
+                Available Programme Categories
               </p>
 
               <ul className="mt-4 space-y-3 text-sm text-[#59645D]">
-                {programmes.map((programme) => (
-                  <li key={programme}>• {programme}</li>
+                {programmeCategories.map((item) => (
+                  <li key={item.category}>
+                    <span className="font-medium text-[#003D29]">
+                      {item.category}
+                    </span>
+                    <ul className="ml-4 mt-2 space-y-2">
+                      {item.programmes.map((programme) => (
+                        <li key={programme}>• {programme}</li>
+                      ))}
+                    </ul>
+                  </li>
                 ))}
               </ul>
             </div>
@@ -234,10 +291,17 @@ export default function RegisterPage() {
                         Choose a programme
                       </option>
 
-                      {programmes.map((programme) => (
-                        <option key={programme} value={programme}>
-                          {programme}
-                        </option>
+                      {programmeCategories.map((category) => (
+                        <optgroup
+                          key={category.category}
+                          label={category.category}
+                        >
+                          {category.programmes.map((programme) => (
+                            <option key={programme} value={programme}>
+                              {programme}
+                            </option>
+                          ))}
+                        </optgroup>
                       ))}
                     </select>
                   </div>
